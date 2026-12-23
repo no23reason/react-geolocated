@@ -68,3 +68,14 @@ body {
 .get-position:hover {
   background-color: var(--grayscale-800);
 }
+
+.github-corner {
+  position: absolute;
+  top: 0;
+  right: 0;
+  fill: var(--grayscale-1100);
+}
+
+.github-corner-banner {
+  fill: var(--grayscale-300);
+}

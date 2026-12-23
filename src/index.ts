@@ -190,7 +190,6 @@ export function useGeolocated(config: GeolocatedConfig = {}): GeolocatedResult {
         if (
             !geolocationProvider?.getCurrentPosition ||
             // we really want to check if the watchPosition is available
-            // eslint-disable-next-line @typescript-eslint/no-unnecessary-condition
             !geolocationProvider.watchPosition
         ) {
             throw new Error("The provided geolocation provider is invalid");
