@@ -30,12 +30,12 @@
         "provenance": true
     },
     "scripts": {
-        "dist": "rimraf ./dist-modules && tsc -p .",
+        "dist": "node -e \"fs.rmSync('dist-modules',{recursive:true,force:true})\" && tsc -p .",
         "prepublishOnly": "npm run dist",
         "semantic-release": "semantic-release",
         "start": "npm run docs:dev",
-        "test:js": "vitest run --coverage",
-        "test:lint": "eslint ./src --cache",
+        "test:js": "vitest run",
+        "test:lint": "oxlint --deny-warnings --report-unused-disable-directives ./src",
         "test:tdd": "vitest",
         "test": "npm run test:lint && npm run test:js",
         "docs:dev": "vite",
@@ -45,22 +45,14 @@
         "react": ">= 16.8.0 < 20.0.0"
     },
     "devDependencies": {
-        "@eslint/js": "^10.0.1",
         "@testing-library/react": "^16.0.0",
         "@types/react": "^19.0.1",
-        "@vitejs/plugin-react": "^6.0.3",
-        "@vitest/coverage-v8": "^5.0.0",
-        "eslint": "^10.2.1",
-        "eslint-plugin-react-hooks": "^7.0.0",
         "jsdom": "^31.0.0",
-        "prettier": "~3.10.1",
+        "oxlint": "^1.99.0",
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
-        "react-github-corner": "^2.1.0",
-        "rimraf": "^6.0.1",
         "semantic-release": "^25.0.1",
         "typescript": "5.8.3",
-        "typescript-eslint": "^8.25.0",
         "vite": "^8.1.0",
         "vitest": "^5.0.0"
     }

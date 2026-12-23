@@ -3,26 +3,29 @@ updates:
 - package-ecosystem: npm
   directory: "/"
   schedule:
-    interval: weekly
+    interval: monthly
     time: "04:00"
   open-pull-requests-limit: 10
   groups:
-    eslint:
+    # one PR a month for everything non-breaking
+    minor-and-patch:
+      applies-to: version-updates
       patterns:
-        - "@eslint/*"
-        - "@typescript-eslint/*"
-        - "eslint-*"
-        - "eslint"
-        - "typescript-eslint"
-    react:
+        - "*"
+      update-types:
+        - minor
+        - patch
+    # react and react-dom have to be on the same version
+    react-major:
+      applies-to: version-updates
       patterns:
         - "@types/react"
         - "react"
         - "react-dom"
-    testing-library:
+      update-types:
+        - major
+    # security updates ignore the schedule, so at least batch them
+    security:
+      applies-to: security-updates
       patterns:
-        - "@testing-library/*"
-    vitest:
-      patterns:
-        - "vitest"
-        - "@vitest/*"
+        - "*"
