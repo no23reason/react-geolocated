@@ -1,0 +1,23 @@
+.releaserc.json
+  s_541779f2fbd9f8::t_8217cc3b6c7e28 1-3
+.nvmrc
+  s_541779f2fbd9f8::t_27849fc50d2f5f 1
+package.json
+  s_541779f2fbd9f8::t_ba61da868be14a 54
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "3000612c102fe5a880ee20810994595243ee63fb",
+  "prompts": {},
+  "sessions": {
+    "s_541779f2fbd9f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28031db8-058b-4d44-8044-6d4f5576b9d2",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Dan Homola <dan.homola@gooddata.com>"
+    }
+  }
+}
