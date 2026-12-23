@@ -1,0 +1,23 @@
+package-lock.json
+  s_541779f2fbd9f8::t_4867d9415cdb96 19,1347-1703,7297-7299,7303,7306-7329
+package.json
+  s_541779f2fbd9f8::t_219aa0d49c10d9 55
+tsconfig.json
+  s_541779f2fbd9f8::t_8ca3b85960e827 5,8,12
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f31f03b00a7143b203390bfc0527c43ad6ec5c26",
+  "prompts": {},
+  "sessions": {
+    "s_541779f2fbd9f8": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "28031db8-058b-4d44-8044-6d4f5576b9d2",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Dan Homola <dan.homola@gooddata.com>"
+    }
+  }
+}
