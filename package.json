@@ -3,7 +3,7 @@
     "description": "React hook for using Geolocation API",
     "author": "Dan Homola",
     "user": "no23reason",
-    "version": "0.0.0-semantic-release",
+    "version": "4.5.2",
     "repository": {
         "type": "git",
         "url": "https://github.com/no23reason/react-geolocated.git"
@@ -32,7 +32,6 @@
     "scripts": {
         "dist": "node -e \"fs.rmSync('dist-modules',{recursive:true,force:true})\" && tsc -p .",
         "prepublishOnly": "npm run dist",
-        "semantic-release": "semantic-release",
         "start": "npm run docs:dev",
         "test:js": "vitest run",
         "test:lint": "oxlint --deny-warnings --report-unused-disable-directives ./src",
@@ -51,7 +50,6 @@
         "oxlint": "^1.99.0",
         "react": "^19.0.0",
         "react-dom": "^19.0.0",
-        "semantic-release": "^26.0.3",
         "typescript": "^7.1.2",
         "vite": "^8.1.0",
         "vitest": "^5.0.0"

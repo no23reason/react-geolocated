@@ -3,11 +3,7 @@ name: Deploy Pages
 on:
   workflow_dispatch:
 
-permissions:
-  actions: read
-  contents: read
-  pages: write
-  id-token: write
+permissions: {}
 
 concurrency:
   group: "pages"
@@ -16,6 +12,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
     steps:
       - name: Checkout
         uses: actions/checkout@v7
@@ -38,6 +36,10 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     runs-on: ubuntu-latest
     needs: build
+    permissions:
+      actions: read
+      pages: write # to be able to deploy to GitHub Pages
+      id-token: write # to be able to verify the origin of the deployment
     steps:
       - name: Deploy to GitHub Pages
         id: deployment
