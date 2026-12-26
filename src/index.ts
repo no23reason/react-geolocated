@@ -195,6 +195,8 @@ export function useGeolocated(config: GeolocatedConfig = {}): GeolocatedResult {
             throw new Error("The provided geolocation provider is invalid");
         }
 
+        cancelUserDecisionTimeout();
+
         if (userDecisionTimeout && permissionState !== "granted") {
             userDecisionTimeoutId.current = window.setTimeout(() => {
                 handlePositionError();
@@ -225,6 +227,7 @@ export function useGeolocated(config: GeolocatedConfig = {}): GeolocatedResult {
         positionOptions,
         permissionState,
         clearWatch,
+        cancelUserDecisionTimeout,
     ]);
 
     useEffect(() => {
